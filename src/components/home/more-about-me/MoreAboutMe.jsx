@@ -6,19 +6,21 @@ import SocialMedia from './about/SocialMedia'
 import CrossFit from './about/CrossFit'
 import CrossfitCarousel from './carousel/CrossfitCarousel'
 import Outro from './about/Outro'
+import ContentCreator from './about/ContentCreator'
 
 const MoreAboutMe = () => {
   return (
     <>
-        <div className="flex flex-col items-center bg-white dark:bg-gray-800">
-        <Intro/>
-        <Drone/>
-        <DroneCarousel/>
-        <SocialMedia/>
-        <CrossFit/>
-        <CrossfitCarousel/>
-        <Outro/>
-        </div>
+      <div className="flex flex-col items-center bg-white dark:bg-gray-800">
+        <Intro />
+        <Drone />
+        <DroneCarousel />
+        <ContentCreator />
+        <SocialMedia />
+        <CrossFit />
+        <CrossfitCarousel />
+        <Outro />
+      </div>
     </>
   )
 }
